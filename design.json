@@ -1,0 +1,230 @@
+{
+  "designSystemName": "BasementEcommerce",
+  "version": "1.0.0",
+  "description": "A design system inspired by the 'Basement Ecommerce' UI kit, providing a clean, modern, and minimalist aesthetic for e-commerce applications. It includes guidelines for typography, color palettes, and components for both light and dark modes.",
+  "designPrinciples": [
+    "Modern & Clean: The design is characterized by a minimalist aesthetic with a focus on readability and ease of use.",
+    "User-Centric: Clear visual hierarchy and intuitive component states (active, hover, disabled) guide the user.",
+    "Consistency: A consistent visual language is maintained across all components in both light and dark themes.",
+    "Versatility: The design system is suitable for a wide range of e-commerce applications."
+  ],
+  "typography": {
+    "fontFamily": "Inter, sans-serif",
+    "baseSize": "14px",
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "bold": 700
+    },
+    "styles": {
+      "heading1": {
+        "fontSize": "2.5rem",
+        "fontWeight": "bold"
+      },
+      "heading2": {
+        "fontSize": "2rem",
+        "fontWeight": "bold"
+      },
+      "body": {
+        "fontSize": "1rem",
+        "fontWeight": "regular"
+      },
+      "button": {
+        "fontSize": "0.875rem",
+        "fontWeight": "medium",
+        "textTransform": "uppercase"
+      },
+      "label": {
+        "fontSize": "0.875rem",
+        "fontWeight": "regular"
+      }
+    }
+  },
+  "spacing": {
+    "xs": "4px",
+    "sm": "8px",
+    "md": "16px",
+    "lg": "24px",
+    "xl": "32px"
+  },
+  "borderRadius": {
+    "sm": "4px",
+    "md": "8px",
+    "lg": "16px",
+    "full": "9999px"
+  },
+  "modes": {
+    "light": {
+      "palette": {
+        "primary": "#FF6F00",
+        "secondary": "#333333",
+        "background": "#FFFFFF",
+        "surface": "#F5F5F5",
+        "textPrimary": "#333333",
+        "textSecondary": "#828282",
+        "accent": "#FF6F00",
+        "success": "#27AE60",
+        "error": "#EB5757",
+        "disabled": "#E0E0E0",
+        "border": "#E0E0E0"
+      }
+    },
+    "dark": {
+      "palette": {
+        "primary": "#FF6F00",
+        "secondary": "#FFFFFF",
+        "background": "#1A1A1A",
+        "surface": "#2C2C2C",
+        "textPrimary": "#FFFFFF",
+        "textSecondary": "#BDBDBD",
+        "accent": "#FF6F00",
+        "success": "#27AE60",
+        "error": "#EB5757",
+        "disabled": "#4F4F4F",
+        "border": "#4F4F4F"
+      }
+    }
+  },
+  "components": {
+    "button": {
+      "base": {
+        "borderRadius": "9999px",
+        "padding": "12px 24px",
+        "borderWidth": "1px",
+        "borderStyle": "solid",
+        "fontWeight": "medium",
+        "textTransform": "uppercase"
+      },
+      "variants": {
+        "primary": {
+          "light": {
+            "backgroundColor": "#FF6F00",
+            "borderColor": "#FF6F00",
+            "color": "#FFFFFF",
+            "hover": {
+              "backgroundColor": "#E66300"
+            }
+          },
+          "dark": {
+            "backgroundColor": "#FF6F00",
+            "borderColor": "#FF6F00",
+            "color": "#FFFFFF",
+            "hover": {
+              "backgroundColor": "#E66300"
+            }
+          }
+        },
+        "secondary": {
+          "light": {
+            "backgroundColor": "transparent",
+            "borderColor": "#E0E0E0",
+            "color": "#333333",
+            "hover": {
+              "backgroundColor": "#F5F5F5"
+            }
+          },
+          "dark": {
+            "backgroundColor": "transparent",
+            "borderColor": "#4F4F4F",
+            "color": "#FFFFFF",
+            "hover": {
+              "backgroundColor": "#2C2C2C"
+            }
+          }
+        },
+        "dark": {
+          "light": {
+            "backgroundColor": "#333333",
+            "borderColor": "#333333",
+            "color": "#FFFFFF",
+            "hover": {
+              "backgroundColor": "#4F4F4F"
+            }
+          },
+          "dark": {
+            "backgroundColor": "#FFFFFF",
+            "borderColor": "#FFFFFF",
+            "color": "#333333",
+            "hover": {
+              "backgroundColor": "#E0E0E0"
+            }
+          }
+        }
+      }
+    },
+    "input": {
+      "base": {
+        "borderRadius": "8px",
+        "padding": "12px 16px",
+        "borderWidth": "1px",
+        "borderStyle": "solid"
+      },
+      "states": {
+        "default": {
+          "light": {
+            "backgroundColor": "#F5F5F5",
+            "borderColor": "#E0E0E0",
+            "color": "#333333"
+          },
+          "dark": {
+            "backgroundColor": "#2C2C2C",
+            "borderColor": "#4F4F4F",
+            "color": "#FFFFFF"
+          }
+        },
+        "active": {
+          "light": {
+            "borderColor": "#FF6F00"
+          },
+          "dark": {
+            "borderColor": "#FF6F00"
+          }
+        },
+        "success": {
+          "light": {
+            "borderColor": "#27AE60"
+          },
+          "dark": {
+            "borderColor": "#27AE60"
+          }
+        },
+        "error": {
+          "light": {
+            "borderColor": "#EB5757"
+          },
+          "dark": {
+            "borderColor": "#EB5757"
+          }
+        }
+      }
+    },
+    "tabs": {
+      "base": {
+        "padding": "8px 16px",
+        "borderRadius": "9999px"
+      },
+      "states": {
+        "default": {
+          "light": {
+            "backgroundColor": "transparent",
+            "color": "#828282"
+          },
+          "dark": {
+            "backgroundColor": "transparent",
+            "color": "#BDBDBD"
+          }
+        },
+        "active": {
+          "light": {
+            "backgroundColor": "#333333",
+            "color": "#FFFFFF"
+          },
+          "dark": {
+            "backgroundColor": "#FFFFFF",
+            "color": "#333333"
+          }
+        }
+      }
+    }
+  }
+}
